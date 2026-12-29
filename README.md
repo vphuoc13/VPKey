@@ -8,9 +8,9 @@
 - **Cài đặt nhanh (`VPKey-Setup.exe`):** [Releases → Latest](https://github.com/vphuoc13/VPKey/releases/latest)
 - **Cộng đồng Discord:** [https://vpkey.xyz/discord](https://vpkey.xyz/discord)
 
-### Bản hiện tại: `v2.2.8`
+### Bản hiện tại: `v2.2.9`
 - **Tệp:** `VPKey-Setup.exe` (`754,688` bytes — bộ cài online nhẹ, tự xác minh chữ ký **Ed25519** & **SHA-256** trước khi giải nén)
-- **SHA-256:** `24D13A3064E28CB9A8039D686AE86D8BDD12C269E20939C84FECE90D7F781E95`
+- **SHA-256:** `5EA85FA3CB06FAB3556A010B91BE00B90B66C14EFEA8DBDB0CB3DA7DDBF5BF85`
 
 > **Lưu ý SmartScreen:** Bộ cài hiện chưa ký chứng chỉ Authenticode thương mại nên Windows SmartScreen có thể hiện cảnh báo trên máy mới. Bạn có thể đối chiếu mã **SHA-256** ở trên và chọn *More info → Run anyway* khi tải từ đúng link chính thức `vpkey.xyz` hoặc `github.com/vphuoc13/VPKey`.
 
